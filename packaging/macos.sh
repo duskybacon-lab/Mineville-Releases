@@ -11,7 +11,7 @@ ditto -x -k input/mac.zip input
 app=input/Mineville.app
 exe=Contents/MacOS/Mineville
 plutil -lint "$app/Contents/Info.plist"
-lipo -verify_arch arm64 x86_64 "$app/$exe"
+lipo "$app/$exe" -verify_arch arm64 x86_64
 cp -R input/licenses "$app/Contents/Resources/"
 cp LICENSE.md "$app/Contents/Resources/Mineville-Licence.md"
 # Ad hoc signing for the local app bundle. This is not a Developer ID signature.
