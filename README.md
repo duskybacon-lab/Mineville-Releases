@@ -1,38 +1,26 @@
-<h1 align="center">TerraGrid</h1>
-<p align="center"><strong>A voxel survival sandbox for Windows · Public beta · Solo and multiplayer</strong></p>
-<p align="center"><a href="https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest/download/TerraGrid-Windows.zip"><strong>Download for Windows x64 ↓</strong></a> · <a href="https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest">Release notes</a> · <a href="https://github.com/duskybacon-lab/TerraGrid-Releases/issues/new">Report a bug</a></p>
+# TerraGrid
 
-![A lantern-lit pier overlooking the ocean at sunset in TerraGrid](https://github.com/user-attachments/assets/00ac256f-156d-4dce-80f7-b9c59605718f)
+**[Download for Windows x64](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest/download/TerraGrid-Windows.zip)** · [Release notes](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest) · [Report a bug](https://github.com/duskybacon-lab/TerraGrid-Releases/issues/new)
 
-Build a cabin on the coast before the next thunderstorm rolls in. In the morning, follow the shoreline into the jungle to look for red pandas, or climb a volcano and find the dragon asleep in its crater.
+TerraGrid is a voxel survival game for Windows. Play solo or host a world and invite friends with a code. Each world has procedurally generated terrain, mining villages and different biomes. You can mine and smelt ore, craft tools and armour, and build with wood, stone and glass.
 
-## Play the beta
+<p><img width="49%" alt="Mining village with wooden houses around a central mine shaft" src="https://github.com/user-attachments/assets/df82c6eb-e8da-41dd-95c5-cbef27f4f4e6" /> <img width="49%" alt="A wooden pier at sunset" src="https://github.com/user-attachments/assets/00ac256f-156d-4dce-80f7-b9c59605718f" /></p>
 
-1. Download [TerraGrid-Windows.zip](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest/download/TerraGrid-Windows.zip) and choose **Extract All**. Keep the files together in a folder you can write to.
-2. Open **TerraGrid.exe**. You can play without installing Godot.
-3. Create a single-player world or host one and share the invite code privately with friends.
+## Download and install
 
-> [!IMPORTANT]
-> **TerraGrid is in active beta development.** Bugs and performance issues are possible. Save manually with **Esc → Save** or **Save & Quit**, and back up your favourite worlds before updating.
+1. Download [TerraGrid-Windows.zip](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest/download/TerraGrid-Windows.zip).
+2. Right-click the ZIP file, select **Extract All**, choose a folder and click **Extract**.
+3. Open the extracted folder and double-click **TerraGrid.exe**. Keep the other files in the same folder.
 
-Use **F11** for fullscreen and **V** to switch camera views. For new builds, open **Updates** in the lower-left corner of the main menu.
+You don’t need to install Godot or a separate launcher. To check for updates, select **Updates** in the bottom-left corner of the main menu.
 
-## Where will you settle?
+**TerraGrid is in active beta development.** You may encounter bugs. Press **Esc** and choose **Save** or **Save & Quit** to keep your progress. Back up your worlds before updating.
 
-<img align="right" width="40%" alt="Lava flows down a dark volcanic cone in the savanna" src="https://github.com/user-attachments/assets/fa0b98cc-ef07-4865-9a8d-cb5ebb695a48" />
+<details>
+<summary>Development and credits</summary>
 
-- **Explore** procedurally generated worlds, from snowy forests to open savannas dotted with mining villages.
-- **Craft** tools, armour and shields from the ore you mine and smelt. Upgrade your chests as your collection grows.
-- **Build** with different woods, stairs, slabs and connected glass. Add a lantern to guide you home after dark.
+Built with Godot 4. AI tools helped with development and debugging.
 
-<br clear="right" />
+The menu features *Wildwood Sunset* by Keksuccino, used with permission. Some block textures use adapted colours from Acaitart’s [Good Vibes](https://github.com/Phyronnaz/VoxelAssets/tree/master/GoodVibes) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the licenses folder for additional credits.
 
-## Help improve TerraGrid
-
-[Open an issue](https://github.com/duskybacon-lab/TerraGrid-Releases/issues/new) with your game version, whether you played solo or with friends, and the steps that triggered the problem. A screenshot helps too. Keep invite codes out of public reports.
-
-## Development and credits
-
-**AI disclosure.** TerraGrid was made with help from AI tools, including ChatGPT and Codex, for programming, debugging and visual development.
-
-Built with Godot 4. The menu features *Wildwood Sunset* by Keksuccino, used with permission. Some block textures use adapted colours from Acaitart’s [Good Vibes](https://github.com/Phyronnaz/VoxelAssets/tree/master/GoodVibes) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the game’s licenses folder for further credits.
+</details>
