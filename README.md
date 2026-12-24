@@ -2,9 +2,9 @@
 
 **[Download for Windows x64](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest/download/TerraGrid-Windows.zip)** · [Release notes](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest) · [Report a bug](https://github.com/duskybacon-lab/TerraGrid-Releases/issues/new)
 
-TerraGrid is a voxel survival game for Windows. Play solo or host a world and invite friends with a code. Each world has procedurally generated terrain, mining villages and different biomes. You can mine and smelt ore, craft tools and armour, and build with wood, stone and glass.
+<img width="100%" alt="A wooden pier at sunset" src="https://github.com/user-attachments/assets/00ac256f-156d-4dce-80f7-b9c59605718f" />
 
-<p><img width="49%" alt="Mining village with wooden houses around a central mine shaft" src="https://github.com/user-attachments/assets/df82c6eb-e8da-41dd-95c5-cbef27f4f4e6" /> <img width="49%" alt="A wooden pier at sunset" src="https://github.com/user-attachments/assets/00ac256f-156d-4dce-80f7-b9c59605718f" /></p>
+TerraGrid is a voxel survival game for Windows. Play solo or host a world and invite friends with a code. Each world has procedurally generated terrain, mining villages and different biomes. You can mine and smelt ore, craft tools and armour, and build with wood, stone and glass.
 
 ## Download and install
 
@@ -15,6 +15,8 @@ TerraGrid is a voxel survival game for Windows. Play solo or host a world and in
 You don’t need to install Godot or a separate launcher. To check for updates, select **Updates** in the bottom-left corner of the main menu.
 
 **TerraGrid is in active beta development.** You may encounter bugs. Press **Esc** and choose **Save** or **Save & Quit** to keep your progress. Back up your worlds before updating.
+
+<p align="center"><img width="72%" alt="Mining village with wooden houses around a central mine shaft" src="https://github.com/user-attachments/assets/df82c6eb-e8da-41dd-95c5-cbef27f4f4e6" /></p>
 
 <details>
 <summary>Development and credits</summary>
