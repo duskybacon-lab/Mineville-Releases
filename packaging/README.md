@@ -4,6 +4,8 @@ The [MIT licence](LICENSE) covers the three installer scripts here and the [buil
 
 These scripts package **prebuilt binaries**. Reading them shows how the installers work. It does not show the source code of the game or prove that the binaries are safe.
 
+For version 5.0.1 Beta, see the [Windows build](https://github.com/duskybacon-lab/Mineville-Releases/actions/runs/51684679515), [Mac build](https://github.com/duskybacon-lab/Mineville-Releases/actions/runs/51685180502) and [Intel Mac test](https://github.com/duskybacon-lab/Mineville-Releases/actions/runs/51685147687). Each run links to the exact scripts used. These tests cover installation and headless startup. They do not test desktop security prompts, graphics performance or a full play session.
+
 ## What gets installed
 
 | Platform | Location | Behaviour |

@@ -10,6 +10,8 @@ echo "$hash  input/mac.zip" | shasum -a 256 -c -
 ditto -x -k input/mac.zip input
 app=input/Mineville.app
 exe=Contents/MacOS/Mineville
+# ZIP tools on Windows can leave the Unix execute bit unset.
+chmod 755 "$app/$exe"
 plutil -lint "$app/Contents/Info.plist"
 lipo "$app/$exe" -verify_arch arm64 x86_64
 cp -R input/licenses "$app/Contents/Resources/"
