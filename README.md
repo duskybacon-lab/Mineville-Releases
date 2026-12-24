@@ -1,6 +1,6 @@
 # Mineville
 
-**[Download for Windows x64](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest/download/Mineville-Windows.zip)** · [Release notes](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest) · [Report a bug](https://github.com/duskybacon-lab/Mineville-Releases/issues/new)
+**[Download for Windows x64](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest/download/Mineville-Windows.zip)** · [Release notes](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest) · [Report a bug](https://github.com/duskybacon-lab/Mineville-Releases/issues/new) · [Licence](LICENSE.md)
 
 <img width="100%" alt="A wooden pier at sunset" src="https://github.com/user-attachments/assets/00ac256f-156d-4dce-80f7-b9c59605718f" />
 
@@ -23,6 +23,18 @@ You don’t need to install Godot or a separate launcher. To check for updates, 
 
 Built with Godot 4. AI tools helped with development and debugging.
 
-The menu features *Wildwood Sunset* by Keksuccino, used with permission. Some block textures use adapted colours from Acaitart’s [Good Vibes](https://github.com/Phyronnaz/VoxelAssets/tree/master/GoodVibes) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the licenses folder for additional credits.
+The menu features sunset artwork by Keksuccino from *Wildwood Title Screen*, snowy mountains by [ray_d_ash](https://ray-d-ash.itch.io/free-mountains-and-lake-art) and the [Jersey 10](https://github.com/google/fonts/tree/main/ofl/jersey10) font. Mineville uses Acaitart’s [Good Vibes](https://github.com/Phyronnaz/VoxelAssets/tree/master/GoodVibes) textures under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with changes to grass and foliage colours. The Windows download includes credits and licence notices in the `licenses` and `online` folders.
 
 </details>
+
+## Licence and copyright
+
+**© 2026 DuskyBacon. All rights reserved.**
+
+Mineville is free to play for personal use. You can share the official download link and monetise videos and streams of your gameplay. Please get permission before reselling or reuploading the game. The [Mineville licence](LICENSE.md) explains these permissions and how third-party licences apply.
+
+## Independence disclaimer
+
+**Mineville is an independent game. It is not an official Minecraft product. Neither Mojang Studios nor Microsoft is affiliated with Mineville or has approved, sponsored or endorsed it.**
+
+You can play Mineville without Minecraft, a Minecraft account or any Minecraft game files. Minecraft and its associated trademarks belong to their respective owners.
