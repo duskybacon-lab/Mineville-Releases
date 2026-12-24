@@ -6,7 +6,7 @@ on:
       platform:
         description: Installer to test
         type: choice
-        options: [both, windows, macos]
+        options: [both, windows, macos, macos-intel]
         default: both
 permissions:
   contents: read
@@ -16,7 +16,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: ${{ fromJSON(inputs.platform == 'windows' && '["windows-2025"]' || inputs.platform == 'macos' && '["macos-15"]' || '["windows-2025","macos-15"]') }}
+        os: >-
+          ${{ fromJSON(
+            inputs.platform == 'windows' && '["windows-2025"]' ||
+            inputs.platform == 'macos' && '["macos-26"]' ||
+            inputs.platform == 'macos-intel' && '["macos-15-intel"]' ||
+            '["windows-2025","macos-26"]'
+          ) }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 12
     steps:
