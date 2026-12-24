@@ -29,8 +29,9 @@ foreach ($folder in 'Programs','DesktopDirectory') {
     $shortcut = Join-Path ([Environment]::GetFolderPath($folder)) 'Mineville.lnk'
     if (!(Test-Path $shortcut)) { throw "Missing $folder shortcut" }
 }
-Run-Checked "$game/Mineville.exe" '--headless --quit-after 10 --log-file mineville-test.log'
-$log = Get-Content mineville-test.log -Raw
+$logPath = Join-Path $env:RUNNER_TEMP 'mineville-test.log'
+Run-Checked "$game/Mineville.exe" ('--headless --quit-after 10 --log-file "' + $logPath + '"')
+$log = Get-Content -LiteralPath $logPath -Raw
 if ($log -notmatch 'Godot Engine' -or $log -match 'ERROR:') { throw $log }
 $saves = Join-Path $env:APPDATA 'Godot/app_userdata/TerraGrid/worlds'
 New-Item -Force -ItemType Directory $saves | Out-Null

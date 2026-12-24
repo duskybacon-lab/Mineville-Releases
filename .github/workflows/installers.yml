@@ -1,6 +1,13 @@
 # SPDX-License-Identifier: MIT
 name: Build and test Mineville installers
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: Installer to test
+        type: choice
+        options: [both, windows, macos]
+        default: both
 permissions:
   contents: read
 jobs:
@@ -9,11 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - os: macos-15
-            extension: pkg
-          - os: windows-2025
-            extension: exe
+        os: ${{ fromJSON(inputs.platform == 'windows' && '["windows-2025"]' || inputs.platform == 'macos' && '["macos-15"]' || '["windows-2025","macos-15"]') }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 12
     steps:
@@ -29,8 +32,8 @@ jobs:
         run: bash packaging/macos.sh
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: Mineville-${{ matrix.extension }}
-          path: out/Mineville-Setup.${{ matrix.extension }}
+          name: Mineville-${{ runner.os == 'Windows' && 'exe' || 'pkg' }}
+          path: out/Mineville-Setup.${{ runner.os == 'Windows' && 'exe' || 'pkg' }}
           if-no-files-found: error
           retention-days: 1
           compression-level: 0
