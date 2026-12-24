@@ -1,6 +1,6 @@
 # Mineville
 
-**[Download for Windows x64](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest/download/Mineville-Windows.zip)** · [Release notes](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest) · [Report a bug](https://github.com/duskybacon-lab/TerraGrid-Releases/issues/new)
+**[Download for Windows x64](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest/download/Mineville-Windows.zip)** · [Release notes](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest) · [Report a bug](https://github.com/duskybacon-lab/Mineville-Releases/issues/new)
 
 <img width="100%" alt="A wooden pier at sunset" src="https://github.com/user-attachments/assets/00ac256f-156d-4dce-80f7-b9c59605718f" />
 
@@ -8,7 +8,7 @@ Mineville is a voxel survival game for Windows. Play solo or host a world and in
 
 ## Download and install
 
-1. Download [Mineville-Windows.zip](https://github.com/duskybacon-lab/TerraGrid-Releases/releases/latest/download/Mineville-Windows.zip).
+1. Download [Mineville-Windows.zip](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest/download/Mineville-Windows.zip).
 2. Right-click the ZIP file, select **Extract All**, choose a folder and click **Extract**.
 3. Open the extracted folder and double-click **Mineville.exe**. Keep the other files in the same folder.
 
