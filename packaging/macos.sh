@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: MIT
 set -euo pipefail
 cd "$(dirname "$0")/.."
-url=https://github.com/duskybacon-lab/Mineville-Releases/releases/download/v5.0.2-beta/Mineville-macOS.zip
-hash=d56669fdc667c607de04f403f6ef9b6df6c779ac32b68be1165ba043ffcc9ee5
+url=https://github.com/duskybacon-lab/Mineville-Releases/releases/download/v5.0.3-beta/Mineville-macOS.zip
+hash=577435eb18545999eb492784219a4b395d6a759cde73a4578c3ed5fef710bfc2
 mkdir input out
 curl -fLsS --retry 3 "$url" -o input/mac.zip
 echo "$hash  input/mac.zip" | shasum -a 256 -c -
@@ -25,7 +25,7 @@ pkgbuild --analyze --root input/root input/components.plist
 plutil -replace 0.BundleIsRelocatable -bool NO input/components.plist
 plutil -replace 0.BundleOverwriteAction -string upgrade input/components.plist
 pkgbuild --root input/root --component-plist input/components.plist \
-  --identifier com.duskybaconlab.mineville.pkg --version 5.0.2 \
+  --identifier com.duskybaconlab.mineville.pkg --version 5.0.3 \
   --install-location /Applications --ownership recommended out/Mineville-Setup.pkg
 pkgutil --payload-files out/Mineville-Setup.pkg | grep 'Contents/MacOS/Mineville$'
 if [[ "${GITHUB_ACTIONS:-}" == true ]]; then

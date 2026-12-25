@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: MIT
 $ErrorActionPreference = 'Stop'
 Set-Location "$PSScriptRoot/.."
-$url = 'https://github.com/duskybacon-lab/Mineville-Releases/releases/download/v5.0.2-beta/Mineville-Windows.zip'
-$hash = 'cb29807b9fab68d8709d81b0ee4d130a9576464cb6e9ed07a910e836139770de'
+$url = 'https://github.com/duskybacon-lab/Mineville-Releases/releases/download/v5.0.3-beta/Mineville-Windows.zip'
+$hash = 'f563d20d38fde77f26a85ddacfb62d3518598924f16400930f08586760794f61'
 if (Test-Path input) { throw 'Build in a clean checkout' }
 New-Item -ItemType Directory input | Out-Null
 Invoke-WebRequest -Uri $url -OutFile input/windows.zip
