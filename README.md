@@ -24,7 +24,7 @@ Quit Mineville first if you already have it open. The installers include the gam
 | Windows x64 | Open [Mineville-Setup.exe](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest/download/Mineville-Setup.exe) and select **Install**. | Choose **Launch Mineville** at the end of setup, or use the Start menu or desktop shortcut. |
 | Mac · Apple silicon or Intel | Open [Mineville-Setup.pkg](https://github.com/duskybacon-lab/Mineville-Releases/releases/latest/download/Mineville-Setup.pkg) and follow Apple’s Installer. | Open **Applications → Mineville**. |
 
-**Updates** is in the bottom-left corner of the main menu. Windows can update in place. On Mac, download the new package, quit the game and run the installer again.
+**Updates** is in the bottom-left corner of the main menu. Windows can update in place. On Mac, install 5.0.2 Beta or newer manually once. For compatible releases, choose **Update & restart**. If an update requires a new installer, choose **Get Mac installer** or **Cancel**. Back up your worlds and quit Mineville before running the installer.
 
 **Mineville is in active beta development.** You may encounter bugs. Press **Esc** and choose **Save** or **Save & Quit** to keep your progress. Back up your worlds before updating.
 
