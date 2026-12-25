@@ -5,8 +5,8 @@
 [Setup]
 AppId=com.duskybaconlab.mineville
 AppName={#Title}
-AppVersion=5.0.3 Beta
-VersionInfoVersion=5.0.3.504
+AppVersion=5.0.4 Beta
+VersionInfoVersion=5.0.4.505
 AppPublisher=DuskyBacon
 AppPublisherURL={#AppURL}
 AppUpdatesURL={#AppURL}/releases/latest
